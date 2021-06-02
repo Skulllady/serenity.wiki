@@ -1,6 +1,6 @@
 # Database Schema
 ## Visual:
-![Database Schema](/app/models/database_schema.png)
+![Database Schema](https://github.com/Skulllady/serenity/blob/main/app/models/database_schema.PNG)
 
 ## Markdown Format:
 
@@ -8,7 +8,7 @@
 | column      | data type    | details               |
 |-------------|--------------|-----------------------|
 | id          | integer      | not null, primary key |
-| username    | varchar(255) | not null, unique     |
+| username    | varchar(255) | not null, unique      |
 | email       | varchar(255) | not null, unique      |
 | hashedPW    | bytea        | not null              |
 | createdAt   | timestampz   | not null              |
