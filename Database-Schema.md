@@ -1,6 +1,6 @@
 # Database Schema
 ## Visual:
-
+![Database Schema](/app/models/database_schema.png)
 
 ## Markdown Format:
 
