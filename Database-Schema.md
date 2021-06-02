@@ -1,4 +1,8 @@
-## Main Features
+# Database Schema
+## Visual:
+
+
+## Markdown Format:
 
 ### Users
 | column      | data type    | details               |
@@ -30,6 +34,7 @@
 | date        | varchar(255) | not null              |
 | transaction | varchar(255) | not null              |
 | amount      | integer      | not null              |
+| account_id  | integer      | not null              |
 | category_id | integer      | not null              |
 | createdAt   | timestamps   | not null              |
 | updatedAt   | timestamps   | not null              |
