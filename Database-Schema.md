@@ -22,8 +22,8 @@
 | account_name    | varchar(255) | not null              |
 | account_type    | varchar(255) | not null              |
 | institution     | varchar(255) | not null              |
-| balance         | float        |                       |
-| user_id         | integer      |                       |
+| balance         | float        | not null              |
+| user_id         | integer      | not null              |
 | createdAt       | timestamps   | not null              |
 | updatedAt       | timestamps   | not null              |
 
@@ -35,7 +35,7 @@
 | transaction | varchar(255) | not null              |
 | amount      | float        | not null              |
 | account_id  | integer      | not null              |
-| category_id | integer      | not null              |
+| category_id | integer      |                       |
 | createdAt   | timestamps   | not null              |
 | updatedAt   | timestamps   | not null              |
 
