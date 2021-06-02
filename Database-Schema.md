@@ -1,5 +1,3 @@
-## [🧙🏽‍♂️View the fantastically colorful version here🔮](https://drawsql.app/jemcodes/diagrams/hobbetsy)
-
 ## Main Features
 
 ### Users
